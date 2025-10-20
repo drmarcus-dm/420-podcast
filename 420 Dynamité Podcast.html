@@ -1,0 +1,167 @@
+here<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="420 Podcast – Current affairs, culture, and cannabis news hosted by Dynamité Mw under Dynamité Digital."/>
+    <meta property="og:title" content="420 Podcast by Dynamité Mw"/>
+    <meta property="og:description" content="Stay updated on cannabis news, policy, and culture."/>
+    <meta property="og:image" content="https://yourdomain.com/og-image.jpg"/>
+    <meta property="og:url" content="https://yourdomain.com"/>
+    <title>420 Podcast | Dynamité Mw | Dynamité Digital</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+
+    <style>
+        :root {
+            --green-dark: #1a3c34;
+            --green-light: #2ecc71;
+            --accent: #f1c40f;
+            --bg: #121212;
+            --text: #ecf0f1;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        a { color: var(--green-light); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1516205886175-2c0c7c4e6c32?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            color: var(--accent);
+            margin-bottom: .5rem;
+        }
+        .tagline {
+            font-size: 1.5rem;
+            max-width: 700px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 2rem;
+            padding: .8rem 2rem;
+            background: var(--green-light);
+            color: #000;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform .2s;
+        }
+        .btn:hover { transform: scale(1.05); }
+
+        section { padding: 4rem 2rem; max-width: 1200px; margin: auto; }
+        h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: var(--accent);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .episodes { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); }
+        .episode {
+            background: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,.5);
+        }
+        .episode img { width:100%; height:180px; object-fit:cover; }
+        .episode-info { padding:1.5rem; }
+        .episode-title { font-weight: bold; margin-bottom:.5rem; }
+        .episode-date { font-size:.9rem; color:#bbb; }
+
+        .about { background:#1a1a1a; }
+        .about p { max-width:800px; margin:auto; text-align:center; }
+
+        footer {
+            background: var(--green-dark);
+            color: #fff;
+            text-align:center;
+            padding:2rem;
+            font-size:.9rem;
+        }
+        .social a { margin:0 .5rem; font-size:1.5rem; }
+
+        @media (max-width:600px) {
+            .logo { font-size:2.5rem; }
+            .tagline { font-size:1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">420 Podcast</div>
+    <p class="tagline">Cannabis news, policy, culture &amp; current affairs – hosted by <strong>Dynamité Mw</strong> under <strong>Dynamité Digital</strong>.</p>
+    <a href="#episodes" class="btn">Listen Now</a>
+</header>
+
+<section id="episodes">
+    <h2>Latest Episodes</h2>
+    <div class="episodes">
+
+        <!-- EPISODE TEMPLATE – duplicate & edit -->
+        <div class="episode">
+            <img src="https://images.unsplash.com/photo-1606890658317-7ff4200e7e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Episode thumbnail">
+            <div class="episode-info">
+                <div class="episode-title">Episode 12 – Legalization Updates 2025</div>
+                <div class="episode-date">Oct 15, 2025</div>
+                <audio controls style="width:100%;margin-top:1rem;">
+                    <source src="YOUR_AUDIO_FILE_OR_STREAM_URL.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+
+        <div class="episode">
+            <img src="https://images.unsplash.com/photo-1606890658317-7ff4200e7e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Episode thumbnail">
+            <div class="episode-info">
+                <div class="episode-title">Episode 11 – Cannabis & Mental Health</div>
+                <div class="episode-date">Oct 08, 2025</div>
+                <audio controls style="width:100%;margin-top:1rem;">
+                    <source src="YOUR_AUDIO_FILE_OR_STREAM_URL.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+
+        <!-- Add more episodes here -->
+    </div>
+
+    <!-- Embedded player for platforms (Spotify, Apple, etc.) -->
+    <div style="text-align:center;margin-top:3rem;">
+        <p><strong>Subscribe on your favorite platform:</strong></p>
+        <!-- Replace with your actual embed code -->
+        <iframe src="https://open.spotify.com/embed/show/YOUR_SHOW_ID" width="100%" height="232" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+    </div>
+</section>
+
+<section class="about">
+    <h2>About the Host</h2>
+    <p>Dynamité Mw is a passionate advocate for responsible cannabis use and informed policy. Through the <strong>420 Podcast</strong>, he brings you weekly breakdowns of the latest news, interviews with industry leaders, and thoughtful commentary on how cannabis intersects with society, health, and law.</p>
+    <p><strong>Dynamité Digital</strong> is the creative studio behind the podcast, handling production, branding, and community outreach.</p>
+</section>
+
+<footer>
+    <p>© <script>document.write(new Date().getFullYear())</script> Dynamité Digital. All rights reserved.</p>
+    <div class="social">
+        <a href="https://twitter.com/yourhandle" target="_blank" aria-label="Twitter">𝕏</a>
+        <a href="https://instagram.com/yourhandle" target="_blank" aria-label="Instagram">📸</a>
+        <a href="mailto:contact@420podcast.com" aria-label="Email">✉️</a>
+    </div>
+</footer>
+
+</body>
+</html>
